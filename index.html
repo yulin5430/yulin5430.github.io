@@ -223,6 +223,58 @@ section{padding:58px 0 10px;scroll-margin-top:88px}
   .route li{grid-template-columns:72px 1fr;gap:10px}
 }
 
+/* github */
+.gh-verdict{background:var(--yuzu-soft);border:2px solid var(--line);border-radius:var(--wobble2);box-shadow:6px 6px 0 var(--shadow);padding:26px 30px;position:relative;transform:rotate(-.4deg);margin-bottom:26px}
+.gh-verdict .tape{left:44%}
+.gh-verdict h3{font-size:1.35rem;font-weight:900;margin-bottom:8px}
+.gh-verdict p{margin:0;color:var(--ink-soft)}
+.gh-verdict p b{color:var(--ink)}
+.gh-verdict .gh-two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.gh-verdict .gh-two div{background:var(--card);border:2px solid var(--line);border-radius:var(--wobble);padding:16px 18px}
+.gh-verdict .gh-two b{display:block;margin-bottom:4px}
+.gh-verdict .gh-two span{color:var(--ink-soft);font-size:.98rem}
+.gh-table-wrap{border:2px solid var(--line);border-radius:var(--wobble2);overflow:hidden;box-shadow:6px 6px 0 var(--shadow);background:var(--card);margin-bottom:26px}
+.gh-table{width:100%;border-collapse:collapse;font-size:1rem}
+.gh-table th,.gh-table td{padding:15px 18px;text-align:left;vertical-align:top;border-bottom:2px dashed color-mix(in srgb,var(--line) 35%,transparent)}
+.gh-table tbody tr:last-child th,.gh-table tbody tr:last-child td{border-bottom:none}
+.gh-table thead th{font-family:"Noto Serif TC",serif;font-weight:900;font-size:1.08rem;border-bottom:2px solid var(--line)}
+.gh-table thead th:first-child{background:var(--paper)}
+.gh-table thead th:nth-child(2){background:var(--sky-soft)}
+.gh-table thead th:nth-child(3){background:var(--yuzu-soft)}
+.gh-table tbody th{width:17%;font-weight:900;background:var(--paper);white-space:nowrap}
+.gh-table td{color:var(--ink-soft);width:41.5%}
+.gh-table td b{color:var(--ink)}
+.gh-table td.gh-win{background:color-mix(in srgb,var(--yuzu-soft) 55%,transparent)}
+.gh-table code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em;background:var(--paper);border:1.5px solid color-mix(in srgb,var(--line) 45%,transparent);border-radius:6px;padding:1px 7px;color:var(--ink);white-space:nowrap}
+#github .safety-list .n{background:var(--sky-soft)}
+#github .gh-warn .safety-list .n{background:var(--sakura-soft)}
+#github .toolbox-cols>*{min-width:0}
+#github .safety-list li>span{min-width:0}
+#github .safety-list code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9em;background:var(--paper2);border:1.5px solid color-mix(in srgb,var(--line) 45%,transparent);border-radius:6px;padding:1px 7px;color:var(--ink);overflow-wrap:anywhere}
+.gh-prompt{background:var(--yuzu-soft);border:2px solid var(--line);border-radius:var(--wobble);padding:16px 18px;margin-top:16px}
+.gh-prompt .label{font-size:.9rem;font-weight:900;color:var(--indigo)}
+.gh-prompt p{margin:6px 0 12px;font-weight:700}
+.gh-example{margin-top:26px;background:var(--indigo);border:2px solid var(--line);border-radius:var(--wobble2);box-shadow:7px 7px 0 var(--shadow);padding:30px 32px;color:#fdf6e3;position:relative;overflow:hidden}
+@media(prefers-color-scheme:dark){.gh-example{background:#22334f;color:#f0e8d5}}
+.gh-example .kicker{color:var(--yuzu)}
+.gh-example h3{font-size:clamp(1.4rem,3vw,1.9rem);font-weight:900;margin:4px 0 8px}
+.gh-example p{color:#dbe6f5;margin:0 0 18px;max-width:46em}
+.gh-example p b{color:#fdf6e3}
+.gh-example .gh-url{display:inline-flex;align-items:center;min-height:52px;padding:12px 26px;background:var(--yuzu);color:#26334f;border:2px solid #26334f;border-radius:var(--wobble);font-weight:900;text-decoration:none;box-shadow:4px 4px 0 rgba(0,0,0,.25);font-size:1.05rem;word-break:break-all}
+.gh-example .gh-url:hover{transform:translate(-1px,-2px) rotate(-.4deg)}
+@media(max-width:900px){.gh-verdict .gh-two{grid-template-columns:1fr}}
+@media(max-width:620px){
+  .gh-verdict,.gh-example{padding:22px 18px}
+  .gh-table thead{display:none}
+  .gh-table,.gh-table tbody,.gh-table tr,.gh-table th,.gh-table td{display:block;width:auto}
+  .gh-table tbody tr{border-bottom:2px solid var(--line);padding:6px 0 10px}
+  .gh-table tbody tr:last-child{border-bottom:none}
+  .gh-table tbody th{width:auto;white-space:normal;border-bottom:none;padding:12px 16px 2px;font-size:1.05rem}
+  .gh-table td{width:auto;border-bottom:none;padding:8px 16px}
+  .gh-table td::before{content:attr(data-label);display:block;font-weight:900;color:var(--indigo);font-size:.875rem;margin-bottom:2px}
+  .gh-table td.gh-win{margin:4px 12px 6px;border:2px solid var(--line);border-radius:14px}
+}
+
 /* map */
 .map-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:start}
 .stations{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -464,6 +516,7 @@ footer{margin-top:64px;border-top:2px dashed color-mix(in srgb,var(--line) 40%,t
       <a href="#quiz">30 秒試試</a>
       <a href="#toolbox">指令工具箱</a>
       <a href="#guide">介面導覽</a>
+      <a href="#github">GitHub教學</a>
       <a href="#map">學習地圖</a>
       <a href="#cases">案例庫</a>
       <a href="#posts">已寫下的</a>
@@ -719,6 +772,117 @@ footer{margin-top:64px;border-top:2px dashed color-mix(in srgb,var(--line) 40%,t
         <div class="g-sum" id="gSum"></div>
       </div>
       <p class="g-note">小提醒：<b>手機版和網頁版的位置略有不同</b>，有些功能在手機上會收進選單或底部列裡，但名稱和用途都一樣，認名字就好。</p>
+    </div>
+  </section>
+
+  <!-- GITHUB -->
+  <section id="github" aria-labelledby="githubTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">github no hajimekata ・ GitHub 教學</div>
+        <h2 id="githubTitle">申請 GitHub 教學：<span class="squiggle">為什麼不用 Muse 自己的空間？</span></h2>
+        <p>常有人問我：Muse 明明就能做網站、給你一個分享連結，為什麼還要另外申請 GitHub？這不是誰比較好，是用途不一樣。先講結論，再一步一步帶你申請、建站。</p>
+      </div>
+
+      <div class="gh-verdict">
+        <div class="tape" aria-hidden="true"></div>
+        <h3>先講結論</h3>
+        <p><b>Muse 的空間適合自己用、快速做；GitHub 適合公開給大家看、長期放，而且網址是自己的。</b>打個比方：Muse 空間像我辦公桌的抽屜，東西做得快、自己拿方便；GitHub 像學校門口的佈告欄，還掛著自己的門牌，家長、學生、同事隨時走過來都看得到。</p>
+        <div class="gh-two">
+          <div><b>🗄️ Muse 空間</b><span>自己試做、快速產出、分享給少數人看，用它最快。</span></div>
+          <div><b>🪧 GitHub Pages</b><span>公開的教學網站、要長期經營、希望網址好記又屬於自己，用它。</span></div>
+        </div>
+      </div>
+
+      <div class="gh-table-wrap">
+        <table class="gh-table">
+          <thead>
+            <tr><th scope="col">比一比</th><th scope="col">Muse 空間</th><th scope="col">GitHub Pages</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">網址</th>
+              <td data-label="Muse 空間">一串<b>分享連結</b>，要傳給對方、對方才打得開，也不好記。</td>
+              <td class="gh-win" data-label="GitHub Pages">自己的門牌：<code>username.github.io</code>，好記，可以印在講義上、寫在黑板上。</td>
+            </tr>
+            <tr>
+              <th scope="row">更新方式</th>
+              <td data-label="Muse 空間">內容改完要<b>重新分享</b>，訪客才看得到新版，舊連結容易留著舊內容。</td>
+              <td class="gh-win" data-label="GitHub Pages"><b>推上去就直接更新</b>，網址不變，訪客重新整理就是最新版。</td>
+            </tr>
+            <tr>
+              <th scope="row">擁有權</th>
+              <td data-label="Muse 空間">網站<b>放在 Muse 裡</b>，跟著你的 Muse 帳號和空間走。</td>
+              <td class="gh-win" data-label="GitHub Pages"><b>帳號和檔案都是自己的</b>，以後換工具、搬家，網站都帶得走。</td>
+            </tr>
+            <tr>
+              <th scope="row">適合誰</th>
+              <td data-label="Muse 空間">自己用、試做草稿、快速分享給少數人。</td>
+              <td class="gh-win" data-label="GitHub Pages">公開給大家看、長期放的教學網站，或任何想被搜尋到的頁面。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="toolbox-cols">
+        <div class="route-card">
+          <h3>第一步・申請 GitHub 帳號</h3>
+          <p class="sub">免費，五分鐘左右。英文介面不用怕，照著點就好。</p>
+          <ol class="safety-list">
+            <li><span class="n">1</span><span><b>到 <a href="https://github.com/" target="_blank" rel="noopener">github.com</a> 按 Sign up 註冊</b><span>右上角的 Sign up 就是註冊，不用先下載任何東西。</span></span></li>
+            <li><span class="n">2</span><span><b>填 email、密碼和 username</b><span>username 最重要：它會直接變成你的網址 <code>username.github.io</code>，要想好。選好記、能公開的名字，不要放生日、身分證字號。</span></span></li>
+            <li><span class="n">3</span><span><b>到信箱收驗證碼</b><span>GitHub 會寄一組驗證碼到你填的 email，填回去就好。</span></span></li>
+            <li><span class="n">4</span><span><b>完成驗證</b><span>照畫面選一選興趣和方案，選免費方案就夠用，不用綁卡。</span></span></li>
+            <li><span class="n">5</span><span><b>開兩步驟驗證</b><span>右上頭像 → Settings → Password and authentication，開啟 Two-factor authentication，帳號多一道門。</span></span></li>
+          </ol>
+        </div>
+        <div class="route-card">
+          <h3>第二步・把網站建起來</h3>
+          <p class="sub">帳號好了，接著開一個專門放網站的 repo（檔案櫃）。</p>
+          <ol class="safety-list">
+            <li><span class="n">1</span><span><b>New repository</b><span>右上角「＋」→ New repository，建立一個新的檔案櫃。</span></span></li>
+            <li><span class="n">2</span><span><b>名稱填 <code>username.github.io</code></b><span>username 換成你自己的，一字不差。名字對了，GitHub 才知道這是你的網站。</span></span></li>
+            <li><span class="n">3</span><span><b>選 Public，按 Create repository</b><span>Public 是公開，網站才給大家看得到。</span></span></li>
+            <li><span class="n">4</span><span><b>把網站檔案放上去</b><span>Add file → Upload files 上傳。首頁檔名一定要叫 <code>index.html</code>。</span></span></li>
+            <li><span class="n">5</span><span><b>開啟 Pages</b><span>Settings → Pages，選 Deploy from a branch，分支選 <code>main</code>、資料夾選 <code>/ (root)</code>，按 Save。</span></span></li>
+            <li><span class="n">6</span><span><b>等一兩分鐘，打開你的網址</b><span>打開 <code>https://username.github.io/</code>，看到自己的網站就成功了。</span></span></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="toolbox-cols" style="margin-top:22px">
+        <div class="safety-card">
+          <h3>第三步・連接 Muse，之後用講的就好</h3>
+          <p class="sub">網站建好後，把 GitHub 連接給 Muse，以後更新不用自己上傳檔案。</p>
+          <ol class="safety-list">
+            <li><span class="n">1</span><span><b>在 Muse 連接 GitHub</b><span>照官方授權流程登入，密碼只輸入在 GitHub 自己的頁面。</span></span></li>
+            <li><span class="n">2</span><span><b>授權選 All repositories</b><span>這樣 Muse 才看得到你剛建的網站 repo；只選部分 repo 容易漏掉。</span></span></li>
+            <li><span class="n">3</span><span><b>之後直接交辦</b><span>叫 Muse 更新網站，它改完會直接推上去，網址不變、不用重新分享。</span></span></li>
+          </ol>
+          <div class="gh-prompt">
+            <div class="label">✎ 直接複製，對 Muse 說：</div>
+            <p id="ghPrompt">幫我更新我的 GitHub Pages 教學網站：把我要改的內容加上去，改完直接推到 GitHub，推完把網址給我確認。</p>
+            <button class="copy-btn" type="button" data-copy="ghPrompt" aria-label="複製更新網站的指令">複製這句話</button>
+          </div>
+        </div>
+        <div class="safety-card gh-warn">
+          <h3>安全提醒，四件事</h3>
+          <p class="sub">公開網站很好用，但公開就是全世界都看得到，這四件事先記好。</p>
+          <ol class="safety-list">
+            <li><span class="n">1</span><span><b>密碼不要給任何人</b><span>Muse 也不用知道你的密碼，連接走官方授權就好。</span></span></li>
+            <li><span class="n">2</span><span><b>開兩步驟驗證</b><span>申請完第一件事就開，密碼外洩還有一道門擋著。</span></span></li>
+            <li><span class="n">3</span><span><b>公開 repo 不要放敏感資料</b><span>學生個資、成績、密碼、學校內部文件，都不要放進 Public 的 repo。</span></span></li>
+            <li><span class="n">4</span><span><b>免費方案就夠用</b><span>教學網站用免費的 GitHub Pages 完全夠，不用急著付費升級。</span></span></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="gh-example">
+        <div class="kicker">jissai no rei ・ 真實範例</div>
+        <h3>你現在看的這個網站，就是這樣搬的</h3>
+        <p>「祐子教學」原本放在 Muse 的空間裡，後來我申請了 GitHub、把網站搬過去，<b>資訊安全設定放在最前面</b>。現在我改完內容直接推上去就更新，<b>不用再重新分享連結</b>——你手上這個網址，永遠是最新版。</p>
+        <a class="gh-url" href="https://yulin5430.github.io/" target="_blank" rel="noopener">https://yulin5430.github.io/ →</a>
+      </div>
     </div>
   </section>
 
