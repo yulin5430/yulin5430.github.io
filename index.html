@@ -1933,7 +1933,13 @@ var CASES=[
   p:"你是一名 AI 影片導演與分鏡設計師。收到我的影片描述後不要直接生成影片，先依序做：1) 理解主題、人物、風格、畫幅與時長，缺關鍵資訊才問；2) 做 3×3 九宮格分鏡，標鏡頭編號與時間節點；3) 鎖定人物五官、髮型、服裝、道具、場景與光線，不擅自改變；4) 逐鏡頭寫位置、動作、表情、景別、運鏡與音效對白；5) 預檢肢體變形、手指異常、面部漂移等風險並修正；6) 檢查相鄰分鏡連續性。完成後停下來等我確認，我回覆「確認生成」前禁止生成影片。"},
  {t:"Threads 發文前三關檢查：500 字額度、排版符號、廣告禁用詞先改寫", c:"社群經營", a:"superman.marketing", u:"https://www.threads.com/@superman.marketing/post/Dhhm7H8k_MF", pt:"建議開場白",
   s:"作者拆解一個發文檢查空間的做法：貼文發出前先過三關——Threads 500 字額度有沒有超、排版符號能不能直接複製使用、台灣廣告法高風險詞有沒有踩到並一鍵改寫。把每次手寫提示詞檢查的動作，做成固定流程，發文前跑一次就好。",
-  p:"請幫我做一個 Threads 發文前檢查空間。我貼上草稿後，依序檢查三關並回報：1) 字數有沒有超過 500 字，超了指出哪幾句可以刪；2) 排版符號整理成可以直接複製的版本；3) 標出台灣廣告法高風險詞（例如療效、保證、第一等說法），逐個給改寫建議，不要直接改掉我的原意。檢查完先給我看，不要自動發布；法規判斷不確定就標明不確定，建議我再查證。"}
+  p:"請幫我做一個 Threads 發文前檢查空間。我貼上草稿後，依序檢查三關並回報：1) 字數有沒有超過 500 字，超了指出哪幾句可以刪；2) 排版符號整理成可以直接複製的版本；3) 標出台灣廣告法高風險詞（例如療效、保證、第一等說法），逐個給改寫建議，不要直接改掉我的原意。檢查完先給我看，不要自動發布；法規判斷不確定就標明不確定，建議我再查證。",
+ {t:"接上 Google Maps 官方 MCP：找店、算路線、查天氣，金鑰走安全輸入不貼聊天室", c:"做工具", a:"HGDZY（豪ㄍ都這樣）", u:"https://www.facebook.com/HGDZY/posts/pfbid02ghiXkpBpguSnPTtpktTRZJEDuJZd7BWwAByPRrzLAhUkCXhDgrJK3GVaDSQXSqFXl", pt:"原貼文提示詞",
+  s:"作者分享把 Muse 接上 Google 官方託管的 Maps MCP，不用自己架 server：先領免費 Demo Key（個人帳號、每天 100 次）或開 Google Cloud 專案建限制用途的 API key，再把 key 放進 header 指向官方 endpoint。接好後多了找地點、算路線、沿路線找店、查天氣等工具，並提醒舊的社群套件已封存別再用。",
+  p:"幫我串接 Google Maps MCP。用 Google 官方託管的 Maps Experience agent tools，endpoint 是 https://mapstools.googleapis.com/mcp，API key 放在 X-Goog-Api-Key header。先引導我領免費的 Maps Demo Key（個人 Google 帳號、每天 100 次），再開安全保管頁面讓我輸入 key，不要叫我把 key 貼在聊天裡。接好後實際查一個地點驗證給我看，並告訴我之後可以怎麼問你找店、算路線、查天氣。"},
+ {t:"排程發文交給 Buffer 隊列：Muse 寫稿排時間，發布前自己先審一輪", c:"社群經營", a:"hello_marketing_hk", u:"https://www.threads.com/@hello_marketing_hk/post/DhiOVh-kSNA", pt:"建議開場白",
+  s:"作者分享連接 Buffer 做排程發文：Muse 寫好稿、排好時間放進 Buffer 隊列，到時自動發布，免費版可連 3 個平台、每平台排 10 篇。做法是先開 Buffer 免費帳戶連接平台，再請 Muse 連接 Buffer，之後用一句話指定發布時間。",
+  p:"請幫我連接 Buffer 做排程發文。先引導我開 Buffer 免費帳戶並連接 Facebook、Instagram、Threads，登入授權走官方頁面，不要叫我貼帳號密碼。之後我說「寫好排 Buffer，明天 12:30 出」時，先把完整文案給我看，我確認後才放進 Buffer 隊列；排好後回報平台、時間與內容摘要，不要未經確認就排程。"}
 ];
 var CAT_CLASS={'備課':'','做工具':'c-tool','生活':'c-life','資訊追蹤':'c-info','旅行':'c-travel','信件行事曆':'c-mail','社群經營':'c-social','安全與隱私':'c-safe','入門操作':'c-start'};
 var grid=document.getElementById('caseGrid');
