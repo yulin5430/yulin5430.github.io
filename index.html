@@ -932,7 +932,7 @@ footer{margin-top:64px;border-top:2px dashed color-mix(in srgb,var(--line) 40%,t
       </div>
       <div class="cases" id="caseGrid"></div>
       <div class="case-empty" id="caseEmpty">這個分類還沒有案例，我會繼續掃描補上。</div>
-      <p class="src">來源：Threads 與 Facebook 公開貼文掃描（2026-12-13 首批，2026-12-14 至 12-29 持續新增），共 141 個案例。標「原貼文提示詞」的是原作者分享的短句整理版；標「建議開場白」的是我依案例寫的版本，複製後改成你的情境更好用。案例庫會持續更新。</p>
+      <p class="src">來源：Threads 與 Facebook 公開貼文掃描（2026-12-13 首批，2026-12-14 至 12-29 持續新增），共 147 個案例。標「原貼文提示詞」的是原作者分享的短句整理版；標「建議開場白」的是我依案例寫的版本，複製後改成你的情境更好用。案例庫會持續更新。</p>
     </div>
   </section>
 
@@ -1509,7 +1509,7 @@ function gSelect(i,scrollOnMobile){
 }
 gSelect(0,false);
 
-/* case library: Threads 與 Facebook 公開貼文掃描（2026-12-13 首批，2026-12-14 至 12-29 持續新增），共 141 個案例，摘要為原創整理 */
+/* case library: Threads 與 Facebook 公開貼文掃描（2026-12-13 首批，2026-12-14 至 12-29 持續新增），共 147 個案例，摘要為原創整理 */
 var CASES=[
  {t:"幫學生做每日英文複習空間", c:"備課", a:"cindyy_english", u:"https://www.threads.com/@cindyy_english/post/DgyfOVlkpjk", pt:"建議開場白",
   s:"英文老師用三段提示詞建立一個複習空間，每天自動排好單字、文法和短文，學生打開就能開始複習。第一天就包含單字、現在簡單式文法和一篇生活短文。",
@@ -1939,7 +1939,19 @@ var CASES=[
   p:"幫我串接 Google Maps MCP。用 Google 官方託管的 Maps Experience agent tools，endpoint 是 https://mapstools.googleapis.com/mcp，API key 放在 X-Goog-Api-Key header。先引導我領免費的 Maps Demo Key（個人 Google 帳號、每天 100 次），再開安全保管頁面讓我輸入 key，不要叫我把 key 貼在聊天裡。接好後實際查一個地點驗證給我看，並告訴我之後可以怎麼問你找店、算路線、查天氣。"},
  {t:"排程發文交給 Buffer 隊列：Muse 寫稿排時間，發布前自己先審一輪", c:"社群經營", a:"hello_marketing_hk", u:"https://www.threads.com/@hello_marketing_hk/post/DhiOVh-kSNA", pt:"建議開場白",
   s:"作者分享連接 Buffer 做排程發文：Muse 寫好稿、排好時間放進 Buffer 隊列，到時自動發布，免費版可連 3 個平台、每平台排 10 篇。做法是先開 Buffer 免費帳戶連接平台，再請 Muse 連接 Buffer，之後用一句話指定發布時間。",
-  p:"請幫我連接 Buffer 做排程發文。先引導我開 Buffer 免費帳戶並連接 Facebook、Instagram、Threads，登入授權走官方頁面，不要叫我貼帳號密碼。之後我說「寫好排 Buffer，明天 12:30 出」時，先把完整文案給我看，我確認後才放進 Buffer 隊列；排好後回報平台、時間與內容摘要，不要未經確認就排程。"}
+  p:"請幫我連接 Buffer 做排程發文。先引導我開 Buffer 免費帳戶並連接 Facebook、Instagram、Threads，登入授權走官方頁面，不要叫我貼帳號密碼。之後我說「寫好排 Buffer，明天 12:30 出」時，先把完整文案給我看，我確認後才放進 Buffer 隊列；排好後回報平台、時間與內容摘要，不要未經確認就排程。"},
+ {t:"提示詞刪掉才想起要存：開提示詞庫，一支一檔，檔頭記日期、用法、成品連結", c:"入門操作", a:"ezlife.yea", u:"https://www.threads.com/@ezlife.yea/post/DhkjI2aCYO1", pt:"原貼文提示詞",
+  s:"作者把上週做影片用的提示詞原版刪掉，自己也想不起來寫了什麼，請 Muse 翻之前存好的紀錄把原文撈回來。之後定下規矩：另開一個提示詞庫，一支提示詞一個檔，檔頭記日期、用法和成品連結，好用的當場存進去，找的時候搜檔名就好。",
+  p:"幫我在雲端開一個提示詞庫，一支提示詞一個檔，檔頭記日期、用法、成品連結，之後好用的提示詞都存進去。"},
+ {t:"兩個 AI 之間蓋 MCP 任務信箱：指派、自動喚醒、做完回報，人只做最後查核", c:"做工具", a:"jaswh.chen", u:"https://www.threads.com/@jaswh.chen/post/DhkJXX5Caij", pt:"建議開場白",
+  s:"作者不走登入帳號或串 API 的路，而是在 Muse 這邊架 MCP server 提供建立、領取、完成、提問等工具，透過 OpenAI Secure MCP Tunnel 連到 ChatGPT，不開公開 port。說一聲「指派給螢子」，任務就建好、對方自動被喚醒、做完回報，還能自動接力下一輪；兩邊保留各自記憶，最後查核與決定還是人。",
+  p:"我想讓 Muse 和 ChatGPT 分工合作，不要我來回複製貼上傳話。請先說明 MCP 任務信箱的做法與風險：Muse 這邊架 MCP server 提供建立、領取、完成、提問工具，用 OpenAI Secure MCP Tunnel 連到 ChatGPT，不開公開 port，帳號密碼與金鑰不要叫我貼在聊天裡。先用一個小任務試跑（指派、喚醒、回報各一次）給我看，確認沒問題再正式用；最後查核與決定由我做，不要自動執行對外動作。"},
+ {t:"期末複習做成闖關遊戲：照課本單元分關，每關 20 題，答對賺金幣", c:"備課", a:"楊伯川", u:"https://www.facebook.com/s2368971/posts/pfbid0Dfa2yAVDVuxxYdyqnWmmtvJQ2zXDBQTx8ZTMCWwbwRi7pRBjZFnbhkqnBYHb6xZol", pt:"建議開場白",
+  s:"作者用 Muse 做了國小四上南一版自然與社會的期末考複習遊戲：照課本單元分成一關一關（自然 6 關、社會 5 關），每關 20 題，答對賺金幣、答錯有小偷圖示提醒，連假就能讓學生自己玩著複習。重點是先把單元清單列清楚，題目跟著課本章節走，不是隨機出題。",
+  p:"我是國小老師，想做期末複習闖關遊戲。版本是（南一／康軒／翰林）四上（自然／社會），單元清單我列給你：照單元分關，每關 20 題，答對賺金幣、答錯給提示不要直接公布答案。題目只出我列的單元範圍，不要自己加課外內容；做完先給我試玩，我檢查題目正確再給學生用。不要放學生姓名或成績。"},
+ {t:"餐飲叫貨做成空間：貼舊 LINE 內容建廠商清單，一鍵帶入上次數量再跳轉 LINE", c:"做工具", a:"raiy.tw", u:"https://www.threads.com/@raiy.tw/post/DhkqsFFEwdH", pt:"建議開場白",
+  s:"作者看到別人用 Muse 空間做餐飲叫貨系統，自己也做了一個：貼上以前的 LINE 叫貨內容快速建立廠商品項，設定各家叫貨截止時間，一鍵帶入上次叫貨數量，即時產生叫貨訊息再跳轉 LINE，並記錄今天哪些廠商叫過了、哪些還沒叫。最後仍由自己選聊天室、確認送出，不會亂傳訊息。",
+  p:"我開（早餐店／餐廳／飲料店），每天要用 LINE 跟不同廠商叫貨。請幫我做一個叫貨空間：我先貼幾段以前的 LINE 叫貨內容，你整理出廠商與品項清單給我確認；每家廠商可設叫貨截止時間；叫貨時一鍵帶入上次數量，我改好後產生叫貨訊息，讓我複製或跳轉 LINE 自己確認送出，不要自動傳訊息。還要顯示今天哪些廠商叫過了、哪些還沒叫，並能查歷史叫貨紀錄。"}
 ];
 var CAT_CLASS={'備課':'','做工具':'c-tool','生活':'c-life','資訊追蹤':'c-info','旅行':'c-travel','信件行事曆':'c-mail','社群經營':'c-social','安全與隱私':'c-safe','入門操作':'c-start'};
 var grid=document.getElementById('caseGrid');
