@@ -932,7 +932,7 @@ footer{margin-top:64px;border-top:2px dashed color-mix(in srgb,var(--line) 40%,t
       </div>
       <div class="cases" id="caseGrid"></div>
       <div class="case-empty" id="caseEmpty">這個分類還沒有案例，我會繼續掃描補上。</div>
-      <p class="src">來源：Threads 與 Facebook 公開貼文掃描（2026-12-13 首批，2026-12-14 至 12-31 持續新增），共 161 個案例。標「原貼文提示詞」的是原作者分享的短句整理版；標「建議開場白」的是我依案例寫的版本，複製後改成你的情境更好用。案例庫會持續更新。</p>
+      <p class="src">來源：Threads 與 Facebook 公開貼文掃描（2026-12-13 首批，2026-12-14 至 2027-01-02 持續新增），共 164 個案例。標「原貼文提示詞」的是原作者分享的短句整理版；標「建議開場白」的是我依案例寫的版本，複製後改成你的情境更好用。案例庫會持續更新。</p>
     </div>
   </section>
 
@@ -1509,7 +1509,7 @@ function gSelect(i,scrollOnMobile){
 }
 gSelect(0,false);
 
-/* case library: Threads 與 Facebook 公開貼文掃描（2026-12-13 首批，2026-12-14 至 12-31 持續新增），共 161 個案例，摘要為原創整理 */
+/* case library: Threads 與 Facebook 公開貼文掃描（2026-12-13 首批，2026-12-14 至 2027-01-02 持續新增），共 164 個案例，摘要為原創整理 */
 var CASES=[
  {t:"幫學生做每日英文複習空間", c:"備課", a:"cindyy_english", u:"https://www.threads.com/@cindyy_english/post/DgyfOVlkpjk", pt:"建議開場白",
   s:"英文老師用三段提示詞建立一個複習空間，每天自動排好單字、文法和短文，學生打開就能開始複習。第一天就包含單字、現在簡單式文法和一篇生活短文。",
@@ -1994,6 +1994,15 @@ var CASES=[
  {t:"整理檔案先下護欄：只處理副本、不刪任何檔案，先報總筆數再列清單", c:"安全與隱私", a:"learn.muse.tw", u:"https://www.threads.com/@learn.muse.tw/post/DhrFiLTGAIG", pt:"原貼文",
   s:"作者建議整理檔案前先加一句護欄：只處理副本、不要刪除任何檔案，開始前先報告總筆數，不確定的先標出來問本人。原則是先列清單、再動手，避免整理到一半才發現原檔被動過或數量對不起來。",
   p:"只處理副本，不要刪除任何檔案；開始前先告訴我總筆數，不確定的標出來問我。先列清單，再動手。"},
+ {t:"試算表數字看不懂先別急著算：先清格式標重複空白，彙總附算法再做一頁看板", c:"入門操作", a:"muse.with.momo", u:"https://www.facebook.com/muse.with.momo/posts/pfbid0rGHiHMq3aWZMkDkvkcpoyJCBpYqZbLzr7SPLRnd4rEEpNrisxoc82qy9qnECwWDXl", pt:"原貼文",
+  s:"作者把整理試算表拆成四步：先講清楚這張表要回答什麼問題，再清格式、把重複與空白先標出來，然後才彙總，而且彙總要附上用了哪些欄位、怎麼加總，最後做成一頁看板標總額與分類占比。先清後算、算法講清楚，數字才方便自己核對，不會算完才發現格式亂掉。",
+  p:"這份試算表幫我整理：先檢查格式，重複和空白先標出來；再依＿＿彙總，說明用了哪些欄位、怎麼加總；最後做成一頁看板，標總額和分類占比。"},
+ {t:"書單交給 Muse 挑進購物車：先講二手優先與價格上限，給 ISBN 找得更準，登入自己接手", c:"生活", a:"洪國展", u:"https://www.facebook.com/101goldentime/posts/pfbid01NeYKrVkd1NN8oHENVcfLiQF7QQesH7iNf4NKvB7FccHFU8TuvogHGabAFEWJw19l", pt:"建議開場白",
+  s:"作者第一次請 Muse 依書單到蝦皮二手書店挑書進購物車，分享實測心得：指令要先講清全新或二手、哪個平台、找不到二手能不能接受全新、價格與優先順序；經典書譯名多，附作者甚至 ISBN 找得更準。購物平台多半沒在瀏覽器存登入，跑到一半要自己登入再交回 AI 接手，速度也比 App 慢，先有心理準備。",
+  p:"這是我的書單：＿＿。請在＿＿（平台）幫我找，優先二手、找不到再找全新，價格以最低為準，超過＿＿元的先不要放進購物車、先問我。容易混淆的書我附了作者／ISBN，請照著對。找到的先放購物車就好，不要結帳；需要登入時停下來讓我自己登入，再交給你接手。最後列清單給我核對：每本的版本、價格與連結。"},
+ {t:"兩個 AI 之間別用 Email 傳話：改用 Webhook 按門鐘，做完直接喚醒對方驗收", c:"做工具", a:"slash.horse", u:"https://www.threads.com/@slash.horse/post/DhsZUG7E0-L", pt:"建議開場白",
+  s:"作者比較兩種讓 Muse 與另一個 AI 代理串接的方法：用 Email 通知對方起身驗收，省去定時檢查、省用量，但 Muse 寄信前有時要本人核准，人不在就卡住；他改用 Webhook，先在對方開一條例行任務，把連結與金鑰交給 Muse，做完直接觸發、對方醒來驗收，有問題才找人。比喻是 Email 像寄掛號信要等人簽名，Webhook 像按門鐘、一按就醒。",
+  p:"我想讓 Muse 做完工作後，自動喚醒另一個 AI 代理來驗收，不要用 Email、也不要定時輪詢檢查。請先說明 Webhook 觸發的做法與風險：對方先開例行任務，我把觸發連結交給你；金鑰不要叫我貼在公開地方，權限只給觸發這一件事。先用一個小任務試跑（做完、觸發、對方回報各一次）給我看，確認沒問題再正式用；有問題才通知我，不要自動執行對外動作。"},
 ];
 var CAT_CLASS={'備課':'','做工具':'c-tool','生活':'c-life','資訊追蹤':'c-info','旅行':'c-travel','信件行事曆':'c-mail','社群經營':'c-social','安全與隱私':'c-safe','入門操作':'c-start'};
 var grid=document.getElementById('caseGrid');
